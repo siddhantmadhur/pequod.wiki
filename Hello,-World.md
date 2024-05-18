@@ -5,4 +5,3 @@ Ocelot Media Server is an open and free way of streaming your media. It offers a
 ## Current Status
 The project is in an extremely early stage with no working features. 
 
-
