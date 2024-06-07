@@ -3,6 +3,14 @@ Here you'll find my ramblings regarding this project. I have been having an extr
 
 ***
 
+### [7th June, 2024]
+I have decided to make a huge change in my plan for this project, i.e. to ditch Flutter. This is because while Flutter is an amazing framework, the video_player package that I would have had to use only supports mobile, web, and MacOS. This would also limit my initial goal of wanting support for Linux and Windows. 
+
+Luckily I wasn't too deep with the client before finding this out, so a rework adds no additional time. Moving forward, the new framework will be Electron. While it still prevents me from porting it to mobile as easily as I could have with Flutter, since I am creating a library to interact with the server in TypeScript, a mobile app using React Native is not going to be too difficult to implement, especially since I can share components between the projects. 
+
+My other option was using Tauri but I decided against it as a video_player is something that can be widely inconsistent amongst all native browsers so it can add additional complexities. But since the core of this app is just a React web app, I am open to the idea of porting it to Tauri later down the line. 
+
+
 
 ### [5th June, 2024]
 The server is showing great promise. It can transcode files on the fly, in a structured and predictable manner. User and library creation is also functional. The only things left before a beta release are a metadata matcher so each file is organized under a show (or movie in case of multiple formats), more options to add subtitles or change audio tracks, and an actual client for the server. 
